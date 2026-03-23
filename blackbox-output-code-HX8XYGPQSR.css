@@ -1,0 +1,249 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Header Section */
+header {
+    width: 30%;
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.profile-img img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid rgba(255,255,255,0.2);
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+header h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #bdc3c7;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.contact-item {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+}
+
+.contact-item i {
+    width: 25px;
+    color: #3498db;
+}
+
+.contact-item a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-item a:hover {
+    color: #3498db;
+}
+
+/* Main Content Section */
+main {
+    width: 70%;
+    padding: 40px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Experience Styling */
+.job {
+    margin-bottom: 20px;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.job h4 {
+    font-size: 1.1rem;
+    color: #2c3e50;
+}
+
+.company {
+    font-weight: 600;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+.job ul {
+    list-style-position: inside;
+    margin-top: 5px;
+}
+
+.job li {
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+/* Skills Styling */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tag {
+    background: #ecf0f1;
+    color: #2c3e50;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Education Styling */
+.education-item {
+    margin-bottom: 15px;
+}
+
+/* Responsive Design (Mobile) */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    header {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    main {
+        width: 100%;
+        padding: 30px 20px;
+    }
+}
+
+/* PRINT STYLES - This makes it look like a document when printing */
+@media print {
+    body {
+        background: #fff;
+        color: #000;
+    }
+
+    .container {
+        box-shadow: none;
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+        display: block;
+    }
+
+    header {
+        width: 100%;
+        background: #fff;
+        color: #000;
+        padding: 0;
+        text-align: left;
+        border-bottom: 2px solid #000;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+    }
+
+    .profile-img {
+        float: left;
+        margin-right: 20px;
+    }
+    
+    .profile-img img {
+        width: 100px;
+        height: 100px;
+        border: none;
+    }
+
+    header h1, header h2 {
+        color: #000;
+    }
+
+    .contact-item {
+        display: inline-block;
+        margin-right: 20px;
+    }
+    
+    .contact-item i {
+        color: #000; /* Remove icon colors for print */
+    }
+
+    .contact-item a {
+        color: #000;
+    }
+
+    main {
+        width: 100%;
+        padding: 0;
+    }
+    
+    .section-title {
+        color: #000;
+        border-bottom: 1px solid #000;
+    }
+
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+}
